@@ -1,0 +1,160 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #070220;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 25px;
+  background-color: rgb(11, 16, 69);
+  border-radius: 20pc;
+  height: 5pc;
+  margin-top: 10px;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+.right ul a {
+  margin: 30px;
+  color: burlywood;
+  text-decoration: none;
+}
+
+.right ul a:hover {
+  color: aquamarine;
+  font-size: 1.2em;
+}
+
+.firstSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.leftSection {
+  font-size: 50px;
+}
+
+.rightSection {
+  margin: 0px 0;
+  margin-top: 5pc;
+  size: 100px;
+}
+.purple {
+  color: burlywood;
+}
+
+/* ------------------About----------------/ */
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* margin-left: 15pc; */
+  font-size: 5pc;
+  font-weight: 800;
+  margin-top: 4pc;
+}
+
+.ab {
+  color: burlywood;
+}
+.gt {
+  color: burlywood;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 39px;
+  margin: 70px 120px;
+  background-color: white(38, 26, 103);
+  border-radius: 20px;
+}
+
+/* ----------------------------services------------- */
+.se {
+  color: burlywood;
+}
+.we {
+  color: burlywood;
+}
+.di {
+  color: burlywood;
+}
+.gr {
+  color: burlywood;
+}
+
+.h {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2pc;
+}
+
+.service {
+  margin-left: 3.5pc;
+  margin-right: 3.5pc;
+}
+.a {
+  font-size: 1.5pc;
+}
+.b {
+  font-size: 1.5pc;
+}
+.c {
+  font-size: 1.5pc;
+}
+
+.ser {
+  /* background-color: rgb(133, 223, 239); */
+  margin: 20px 20px;
+  border-radius: 30px;
+  height: 45pc;
+}
+
+.contactme {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 40pc;
+}
+
+.me {
+  font-size: 2pc;
+}
+.lables {
+  height: 30pc;
+  width: 30pc;
+  margin-top: 12pc;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 5px solid #aaa;
+  border-radius: 20px;
+}
+
+button {
+  font-size: 30px;
+  color: white;
+  background-color: burlywood;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  color: orange;
+  font-size: 1.4em;
+}
